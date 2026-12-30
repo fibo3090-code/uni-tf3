@@ -1,0 +1,26 @@
+name: Report a problem / Signaler un problème
+description: Something does not work, looks wrong, is slow or crashes. / Quelque chose ne marche pas, s'affiche mal, rame ou plante.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. In the game: **Uni settings > Report a problem** gives you the line to paste.
+        Cette page est publique. Dans le jeu : **Réglages Uni > Signaler un problème** donne la ligne à coller.
+  - type: textarea
+    id: line
+    attributes:
+      label: The line that starts with UNI1 / La ligne qui commence par UNI1
+      description: Or a photo of it on a console. If you cannot open the game, write "none". / Ou sa photo sur console. Si le jeu ne s'ouvre plus, écrivez « aucune ».
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / Que s'est-il passé, et qu'attendiez-vous ?
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Pictures or crash files / Images ou fichiers de plantage
+      description: Drop them here. Crash files can contain the name of your Windows account. / Glissez-les ici. Les fichiers de plantage peuvent contenir le nom de votre compte Windows.
