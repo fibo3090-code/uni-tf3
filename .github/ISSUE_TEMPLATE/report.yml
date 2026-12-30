@@ -4,8 +4,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        This page is public. In the game: **Uni settings > Report a problem** gives you the line to paste.
-        Cette page est publique. Dans le jeu : **Réglages Uni > Signaler un problème** donne la ligne à coller.
+        This page is public. You can write in any language. In the game: **Uni settings > Report a problem** gives you the line to paste.
+        Cette page est publique. Écrivez dans la langue de votre choix. Dans le jeu : **Réglages Uni > Signaler un problème** donne la ligne à coller.
   - type: textarea
     id: line
     attributes:

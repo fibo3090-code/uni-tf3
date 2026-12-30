@@ -1,0 +1,25 @@
+name: Suggest an idea / Proposer une idée
+description: Something you would like Uni to do, or to do better. / Quelque chose qu'Uni pourrait faire, ou mieux faire.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. You can write in any language.
+        Cette page est publique. Écrivez dans la langue de votre choix.
+  - type: textarea
+    id: need
+    attributes:
+      label: What bothers you or is missing in the game? / Qu'est-ce qui vous gêne ou vous manque dans le jeu ?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like instead? / Qu'aimeriez-vous à la place ?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Does another mod or game do it? / Un autre mod ou un autre jeu le fait-il ?
+      description: Its name or a link, so that its author can be credited. / Son nom ou un lien, pour pouvoir créditer son auteur.
