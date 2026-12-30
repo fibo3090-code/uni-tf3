@@ -1,1 +1,8 @@
 blank_issues_enabled: false
+contact_links:
+  - name: 'Idea · Idée · Idee · Pomysł · Ideia · Идея · アイデア · 아이디어 · 想法'
+    url: https://github.com/fibo3090-code/uni-tf3/discussions/new?category=ideas
+    about: 'Suggest something for Uni, in any language.'
+  - name: 'Question · Frage · Pregunta · Domanda · Vraag · Pytanie · Pergunta · Вопрос · 質問 · 질문 · 提问'
+    url: https://github.com/fibo3090-code/uni-tf3/discussions/new?category=q-a
+    about: 'Ask how something works, in any language.'

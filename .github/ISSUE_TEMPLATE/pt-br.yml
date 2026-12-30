@@ -1,0 +1,25 @@
+name: 'Português (Brasil): Relatar um problema'
+description: 'Algo não funciona, aparece errado, está lento ou trava.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Esta página é pública. Escreva em português. No jogo, **Configurações do Uni > Relatar um problema** preenche este formulário para você. O próprio GitHub continua em inglês: escreva algumas palavras no topo, em **Add a title**, e no final clique em **Create**. Antes disso, talvez [Ajuda e solução de problemas](https://github.com/fibo3090-code/uni-tf3/wiki/pt-br) resolva.'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'O relatório do jogo'
+      description: 'O jogo preenche isto. Se estiver vazio, cole aqui o texto de `uni_report.lua`. No console: uma foto do cartão do relatório. Se o jogo não abrir, escreva "nenhum".'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'O que aconteceu e o que você esperava?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Imagens ou arquivos do travamento'
+      description: 'Arraste-os para cá. Os arquivos do travamento podem conter o nome da sua conta do Windows.'

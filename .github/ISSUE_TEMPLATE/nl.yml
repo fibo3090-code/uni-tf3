@@ -1,0 +1,25 @@
+name: 'Nederlands: Een probleem melden'
+description: 'Iets werkt niet, ziet er verkeerd uit, is traag of crasht.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Deze pagina is openbaar. Schrijf in het Nederlands. In het spel vult **Uni-instellingen > Een probleem melden** dit formulier voor je in. GitHub zelf blijft in het Engels: schrijf bovenaan bij **Add a title** een paar woorden en klik aan het eind op **Create**. Misschien helpt [Hulp en problemen oplossen](https://github.com/fibo3090-code/uni-tf3/wiki/nl) al.'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'Het rapport van het spel'
+      description: 'Het spel vult dit in. Is het leeg, plak dan hier de tekst van `uni_report.lua`. Op een console: een foto van de rapportkaart. Opent het spel niet, schrijf dan "geen".'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'Wat gebeurde er, en wat had je verwacht?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Afbeeldingen of crashbestanden'
+      description: 'Sleep ze hierheen. Crashbestanden kunnen de naam van je Windows-account bevatten.'

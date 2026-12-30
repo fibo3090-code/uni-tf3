@@ -1,0 +1,25 @@
+name: '日本語: 問題を報告'
+description: '動かない、表示がおかしい、重い、異常終了するなど。'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'このページは公開されています。日本語で書いてください。ゲームの **Uni 設定 > 問題を報告** を使うと、このフォームが自動で入力されます。GitHub の画面は英語のままです。上の **Add a title** に短い題名を書き、最後に **Create** を押してください。その前に、[ヘルプとトラブル解決](https://github.com/fibo3090-code/uni-tf3/wiki/ja)で直るかもしれません。'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'ゲームの報告'
+      description: 'ゲームが自動で入力します。空の場合は、`uni_report.lua` の内容をここに貼り付けてください。ゲーム機の場合は報告カードの写真を貼ってください。ゲームが開かない場合は「なし」と書いてください。'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: '何が起きましたか？どうなると思っていましたか？'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: '画像または異常終了時のファイル'
+      description: 'ここにドラッグしてください。異常終了時のファイルには Windows のアカウント名が含まれていることがあります。'

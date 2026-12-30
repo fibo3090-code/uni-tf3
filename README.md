@@ -1,4 +1,4 @@
-**English** · [Français](README.fr.md)
+**English** · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [Español](docs/README.es.md) · [Italiano](docs/README.it.md) · [Nederlands](docs/README.nl.md) · [Polski](docs/README.pl.md) · [Português (Brasil)](docs/README.pt-br.md) · [Русский](docs/README.ru.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [简体中文](docs/README.zh-cn.md) · [繁體中文](docs/README.zh-tw.md)
 
 # Uni for Transport Fever 3
 
@@ -9,7 +9,7 @@
 > [!NOTE]
 > **Uni is not released yet.** There is nothing to download for now. The first version is being tested in the game, and it will be free on mod.io.
 
-[Report a problem](#report-a-problem) · [Suggest an idea](https://github.com/fibo3090-code/uni-tf3/issues/new/choose) · [Contribute](CONTRIBUTING.md)
+[Report a problem](https://github.com/fibo3090-code/uni-tf3/issues/new?template=en.yml) · [Help and troubleshooting](https://github.com/fibo3090-code/uni-tf3/wiki/en) · [Suggest an idea](https://github.com/fibo3090-code/uni-tf3/discussions/new?category=ideas) · [Contribute](CONTRIBUTING.md)
 
 ## What comes first
 
@@ -51,32 +51,30 @@ A part is described here only once it has been tried in the game.
 
 ## Report a problem
 
-You can write in any language. You need a free GitHub account.
+Write in any language. You need a free GitHub account.
 
 1. In the game, open **Uni settings**, then **Report a problem** at the bottom. This button comes with the first release.
-2. Say what went wrong, then copy the line that starts with `UNI1`.
-3. On the [Issues](https://github.com/fibo3090-code/uni-tf3/issues) page, choose **New issue**, paste the line and send.
+2. Say what went wrong. The game then gives you one address: copy it.
+3. Open it in your browser. The form arrives in your language, already filled in: press **Create**.
+
+**Straight to the form in your language:** [English](https://github.com/fibo3090-code/uni-tf3/issues/new?template=en.yml) · [Français](https://github.com/fibo3090-code/uni-tf3/issues/new?template=fr.yml) · [Deutsch](https://github.com/fibo3090-code/uni-tf3/issues/new?template=de.yml) · [Español](https://github.com/fibo3090-code/uni-tf3/issues/new?template=es.yml) · [Italiano](https://github.com/fibo3090-code/uni-tf3/issues/new?template=it.yml) · [Nederlands](https://github.com/fibo3090-code/uni-tf3/issues/new?template=nl.yml) · [Polski](https://github.com/fibo3090-code/uni-tf3/issues/new?template=pl.yml) · [Português (Brasil)](https://github.com/fibo3090-code/uni-tf3/issues/new?template=pt-br.yml) · [Русский](https://github.com/fibo3090-code/uni-tf3/issues/new?template=ru.yml) · [日本語](https://github.com/fibo3090-code/uni-tf3/issues/new?template=ja.yml) · [한국어](https://github.com/fibo3090-code/uni-tf3/issues/new?template=ko.yml) · [简体中文](https://github.com/fibo3090-code/uni-tf3/issues/new?template=zh-cn.yml) · [繁體中文](https://github.com/fibo3090-code/uni-tf3/issues/new?template=zh-tw.yml)
+
+The game crashes, does not start, or Uni does not show up? See [Help and troubleshooting](https://github.com/fibo3090-code/uni-tf3/wiki/en).
 
 > [!IMPORTANT]
 > **This page is public.** Everyone can read what you send.
 
-<details>
-<summary><b>What the UNI1 line contains</b></summary>
-
-The game version, the language, the Uni mods and their version, other mods seen, the number of lines and vehicles, the time played, the settings you changed, and the errors Uni caught. The game shows you all of it before you copy it. It contains no name, no company and no saved game.
-
-</details>
-
-<details>
-<summary><b>After a crash</b></summary>
-
-The game's own files help most. The same window opens their folder: take the newest `.json` file and the `.txt` file of the same time, and drop them in your report. They can contain the name of your Windows account: look for it and remove it first if you do not want it public.
-
-</details>
-
 ## Contribute
 
 Ideas and problem reports are welcome now. The code of each mod will be added here when that mod is released, and you will then be able to propose changes to it. [How to contribute](CONTRIBUTING.md) explains the rules.
+
+## Licence
+
+Copyright © 2026 fibo3090 and the contributors of Uni.
+
+The source code of Uni is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with it, you can obtain one at https://mozilla.org/MPL/2.0/.
+
+In short: you may use, change and share this code, also in your own mod. If you share a file of Uni, changed or not, that file stays under this licence and its source stays available. The [licence](LICENSE) itself is what counts. A part that comes from someone else keeps its own notice, and the name Uni is not covered.
 
 ## Credits
 

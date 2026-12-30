@@ -1,0 +1,25 @@
+name: 'Français: Signaler un problème'
+description: 'Quelque chose ne marche pas, s''affiche mal, rame ou plante.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Cette page est publique. Écrivez en français. Dans le jeu, **Réglages Uni > Signaler un problème** remplit ce formulaire pour vous. GitHub reste en anglais : écrivez quelques mots en haut, dans **Add a title**, et cliquez sur **Create** à la fin. Avant cela, [Aide et dépannage](https://github.com/fibo3090-code/uni-tf3/wiki/fr) a peut-être la solution.'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'Le rapport du jeu'
+      description: 'Le jeu le remplit. S''il est vide, collez ici le texte de `uni_report.lua`. Sur console : une photo de la carte du rapport. Si le jeu ne s''ouvre pas, écrivez « aucun ».'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'Que s''est-il passé, et qu''attendiez-vous ?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Images ou fichiers de plantage'
+      description: 'Glissez-les ici. Les fichiers de plantage peuvent contenir le nom de votre compte Windows.'

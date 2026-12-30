@@ -1,0 +1,25 @@
+name: 'English / other languages: Report a problem'
+description: 'Something does not work, looks wrong, is slow or crashes. Any other language is welcome here too.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'This page is public. Write in English or in any other language. In the game, **Uni settings > Report a problem** fills this form for you. GitHub itself stays in English: write a few words at the top, in **Add a title**, and press **Create** at the end. Before that, [Help and troubleshooting](https://github.com/fibo3090-code/uni-tf3/wiki/en) may solve it.'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'The report from the game'
+      description: 'The game fills this in. If it is empty, paste the text of `uni_report.lua` here. On a console: a photo of the report card. If the game does not open, write "none".'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'What happened, and what did you expect?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Pictures or crash files'
+      description: 'Drop them here. Crash files can contain the name of your Windows account.'

@@ -1,0 +1,23 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        - **English**: What would you like to know? If something is broken, use [this form](https://github.com/fibo3090-code/uni-tf3/issues/new?template=en.yml) instead. Many answers are in the [help](https://github.com/fibo3090-code/uni-tf3/wiki/en).
+        - **Français**: Que voulez-vous savoir ? Si quelque chose ne marche pas, prenez plutôt [ce formulaire](https://github.com/fibo3090-code/uni-tf3/issues/new?template=fr.yml). Beaucoup de réponses sont dans [l'aide](https://github.com/fibo3090-code/uni-tf3/wiki/fr).
+        - **Deutsch**: Was möchtest du wissen? Wenn etwas nicht funktioniert, nimm lieber [dieses Formular](https://github.com/fibo3090-code/uni-tf3/issues/new?template=de.yml). Viele Antworten stehen in der [Hilfe](https://github.com/fibo3090-code/uni-tf3/wiki/de).
+        - **Español**: ¿Qué quieres saber? Si algo no funciona, usa mejor [este formulario](https://github.com/fibo3090-code/uni-tf3/issues/new?template=es.yml). Muchas respuestas están en la [ayuda](https://github.com/fibo3090-code/uni-tf3/wiki/es).
+        - **Italiano**: Cosa vuoi sapere? Se qualcosa non funziona, usa piuttosto [questo modulo](https://github.com/fibo3090-code/uni-tf3/issues/new?template=it.yml). Molte risposte sono nell'[aiuto](https://github.com/fibo3090-code/uni-tf3/wiki/it).
+        - **Nederlands**: Wat wil je weten? Werkt er iets niet, gebruik dan liever [dit formulier](https://github.com/fibo3090-code/uni-tf3/issues/new?template=nl.yml). Veel antwoorden staan in de [hulp](https://github.com/fibo3090-code/uni-tf3/wiki/nl).
+        - **Polski**: Co chcesz wiedzieć? Jeśli coś nie działa, użyj raczej [tego formularza](https://github.com/fibo3090-code/uni-tf3/issues/new?template=pl.yml). Wiele odpowiedzi jest w [pomocy](https://github.com/fibo3090-code/uni-tf3/wiki/pl).
+        - **Português (Brasil)**: O que você quer saber? Se algo não funciona, use [este formulário](https://github.com/fibo3090-code/uni-tf3/issues/new?template=pt-br.yml). Muitas respostas estão na [ajuda](https://github.com/fibo3090-code/uni-tf3/wiki/pt-br).
+        - **Русский**: Что вы хотите узнать? Если что-то не работает, лучше заполните [эту форму](https://github.com/fibo3090-code/uni-tf3/issues/new?template=ru.yml). Многие ответы есть в разделе [«Помощь»](https://github.com/fibo3090-code/uni-tf3/wiki/ru).
+        - **日本語**: 何を知りたいですか？動かないものがある場合は、[こちらのフォーム](https://github.com/fibo3090-code/uni-tf3/issues/new?template=ja.yml)をお使いください。多くの答えは[ヘルプ](https://github.com/fibo3090-code/uni-tf3/wiki/ja)にあります。
+        - **한국어**: 무엇이 궁금하신가요? 작동하지 않는 것이 있으면 [이 양식](https://github.com/fibo3090-code/uni-tf3/issues/new?template=ko.yml)을 이용해 주세요. 많은 답이 [도움말](https://github.com/fibo3090-code/uni-tf3/wiki/ko)에 있습니다.
+        - **简体中文**: 你想了解什么？如果有功能不正常，请改用[这张表单](https://github.com/fibo3090-code/uni-tf3/issues/new?template=zh-cn.yml)。许多答案都在[帮助](https://github.com/fibo3090-code/uni-tf3/wiki/zh-cn)中。
+        - **繁體中文**: 你想了解什麼？如果有功能不正常，請改用[這張表單](https://github.com/fibo3090-code/uni-tf3/issues/new?template=zh-tw.yml)。許多答案都在[說明](https://github.com/fibo3090-code/uni-tf3/wiki/zh-tw)中。
+  - type: textarea
+    id: text
+    attributes:
+      label: 'Question · Frage · Pregunta · Domanda · Vraag · Pytanie · Pergunta · Вопрос · 質問 · 질문 · 提问'
+    validations:
+      required: true

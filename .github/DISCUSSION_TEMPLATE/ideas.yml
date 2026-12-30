@@ -1,0 +1,23 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        - **English**: What bothers you or is missing in the game, and what would you like instead? If another mod already does it, name it.
+        - **Français**: Qu'est-ce qui vous gêne ou vous manque dans le jeu, et qu'aimeriez-vous à la place ? Si un autre mod le fait déjà, nommez-le.
+        - **Deutsch**: Was stört dich oder fehlt dir im Spiel, und was hättest du gern? Wenn ein anderer Mod es schon kann, nenne ihn.
+        - **Español**: ¿Qué te molesta o te falta en el juego, y qué te gustaría? Si otro mod ya lo hace, dinos cuál.
+        - **Italiano**: Cosa ti dà fastidio o ti manca nel gioco, e cosa vorresti? Se un altro mod lo fa già, dicci quale.
+        - **Nederlands**: Wat stoort je of mis je in het spel, en wat zou je graag willen? Als een andere mod het al kan, noem die dan.
+        - **Polski**: Co Ci przeszkadza lub czego brakuje w grze i jak ma być zamiast tego? Jeśli robi to już inny mod, podaj jego nazwę.
+        - **Português (Brasil)**: O que incomoda ou falta no jogo, e o que você gostaria? Se outro mod já faz isso, diga qual.
+        - **Русский**: Что вам мешает или чего не хватает в игре и как бы вы хотели? Если это уже делает другой мод, назовите его.
+        - **日本語**: ゲームで困っていることや足りないものは何ですか？どうなるとよいですか？他の Mod にすでにある場合は、その名前を教えてください。
+        - **한국어**: 게임에서 불편하거나 부족한 점은 무엇이고, 어떻게 되면 좋을까요? 이미 다른 모드에 있다면 그 이름을 알려 주세요.
+        - **简体中文**: 游戏中有什么让你不便或觉得缺少的？你希望怎样？如果已有其他模组能做到，请告诉我们名称。
+        - **繁體中文**: 遊戲中有什麼讓你不便或覺得缺少的？你希望怎樣？如果已有其他模組能做到，請告訴我們名稱。
+  - type: textarea
+    id: text
+    attributes:
+      label: 'Idea · Idée · Idee · Pomysł · Ideia · Идея · アイデア · 아이디어 · 想法'
+    validations:
+      required: true

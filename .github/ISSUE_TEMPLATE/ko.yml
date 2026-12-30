@@ -1,0 +1,25 @@
+name: '한국어: 문제 신고'
+description: '작동하지 않거나, 이상하게 보이거나, 느리거나, 비정상 종료될 때.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: '이 페이지는 공개되어 있습니다. 한국어로 쓰세요. 게임의 **Uni 설정 > 문제 신고**가 이 양식을 대신 채워 줍니다. GitHub 화면은 영어로 나옵니다. 위쪽 **Add a title**에 짧은 제목을 쓰고, 마지막에 **Create**를 누르세요. 그 전에 [도움말과 문제 해결](https://github.com/fibo3090-code/uni-tf3/wiki/ko)에서 해결될 수도 있습니다.'
+  - type: textarea
+    id: line
+    attributes:
+      label: '게임의 보고서'
+      description: '게임이 채워 줍니다. 비어 있으면 `uni_report.lua`의 내용을 여기에 붙여넣으세요. 콘솔에서는 보고서 카드를 찍은 사진을 올리세요. 게임이 열리지 않으면 "없음"이라고 쓰세요.'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: '무슨 일이 있었고, 어떻게 되기를 기대했나요?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: '그림 또는 비정상 종료 파일'
+      description: '여기에 끌어다 놓으세요. 비정상 종료 파일에는 Windows 계정 이름이 들어 있을 수 있습니다.'

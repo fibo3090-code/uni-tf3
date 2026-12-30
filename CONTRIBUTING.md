@@ -6,15 +6,16 @@ Thank you for helping. You do not need to know how to code: a clear problem repo
 
 ## What you can do now
 
-- **Report a problem** or **suggest an idea**: [open a new issue](https://github.com/fibo3090-code/uni-tf3/issues/new/choose), in any language.
-- **Correct this page**: propose a change to its text.
+- **Report a problem**: [choose your language](https://github.com/fibo3090-code/uni-tf3/issues/new/choose).
+- **Suggest an idea** or **ask a question**: in the [Discussions](https://github.com/fibo3090-code/uni-tf3/discussions), in any language.
+- **Correct a page or a translation**: propose a change to its text. The guides of the [wiki](https://github.com/fibo3090-code/uni-tf3/wiki) are the files of the `wiki` folder.
 
 The code of a mod is added here when that mod is released. Until then, there is no code to change.
 
 ## Proposing a change to the code
 
-1. **Talk about it first** for anything bigger than a small fix: open an issue, so that you do not work for nothing.
-2. **One subject per pull request.** Write it in English, along with the code and its comments.
+1. **Talk about it first** for anything bigger than a small fix: open a discussion, so that you do not work for nothing.
+2. **One subject per pull request.** The code and its comments are in English; explain your change in any language.
 3. **Try it in the game**, and say what you tried. If you could not try it, say so.
 4. For a change that players can see, add a picture.
 
@@ -29,7 +30,10 @@ Every pull request is read before it is accepted. An accepted change may be adju
 
 ## Licence
 
-There is no licence file yet: it will be added before the first code. By proposing a change, you agree that it is published under the licence of this repository and as part of the Uni mods on mod.io.
+Uni is under the [Mozilla Public License 2.0](LICENSE). Your change stays yours. By proposing it, you agree that:
+
+- it is published here under the same licence;
+- fibo3090 may also release it, modified or not, as part of the Uni mods on mod.io, under [mod.io's terms](https://mod.io/legal/terms).
 
 ## Be kind
 
@@ -43,15 +47,16 @@ Merci de votre aide. Pas besoin de savoir programmer : un rapport clair ou une b
 
 ### Ce que vous pouvez faire maintenant
 
-- **Signaler un problème** ou **proposer une idée** : [ouvrez un ticket](https://github.com/fibo3090-code/uni-tf3/issues/new/choose), dans la langue de votre choix.
-- **Corriger cette page** : proposez un changement de son texte.
+- **Signaler un problème** : [choisissez votre langue](https://github.com/fibo3090-code/uni-tf3/issues/new/choose).
+- **Proposer une idée** ou **poser une question** : dans les [Discussions](https://github.com/fibo3090-code/uni-tf3/discussions), dans la langue de votre choix.
+- **Corriger une page ou une traduction** : proposez un changement de son texte. Les guides du [wiki](https://github.com/fibo3090-code/uni-tf3/wiki) sont les fichiers du dossier `wiki`.
 
 Le code d'un mod est ajouté ici à la sortie de ce mod. D'ici là, il n'y a pas de code à changer.
 
 ### Proposer un changement du code
 
-1. **Parlez-en d'abord** si c'est plus qu'une petite correction : ouvrez un ticket, pour ne pas travailler pour rien.
-2. **Un seul sujet par pull request.** Écrivez-la en anglais, comme le code et ses commentaires.
+1. **Parlez-en d'abord** si c'est plus qu'une petite correction : ouvrez une discussion, pour ne pas travailler pour rien.
+2. **Un seul sujet par pull request.** Le code et ses commentaires sont en anglais ; expliquez votre changement dans la langue de votre choix.
 3. **Essayez-la dans le jeu**, et dites ce que vous avez essayé. Si vous n'avez pas pu, dites-le aussi.
 4. Pour un changement visible par les joueurs, ajoutez une image.
 
@@ -66,7 +71,10 @@ Chaque pull request est lue avant d'être acceptée. Un changement accepté peut
 
 ### Licence
 
-Il n'y a pas encore de fichier de licence : il sera ajouté avant le premier code. En proposant un changement, vous acceptez qu'il soit publié sous la licence de ce dépôt et dans les mods Uni sur mod.io.
+Uni est sous [Mozilla Public License 2.0](LICENSE). Votre changement reste à vous. En le proposant, vous acceptez que :
+
+- il soit publié ici sous la même licence ;
+- fibo3090 puisse aussi le sortir, modifié ou non, dans les mods Uni sur mod.io, selon [les conditions de mod.io](https://mod.io/legal/terms).
 
 ### Restez aimable
 

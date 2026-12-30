@@ -1,0 +1,25 @@
+name: 'Polski: Zgłoś problem'
+description: 'Coś nie działa, źle wygląda, działa wolno lub powoduje awarię.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Ta strona jest publiczna. Pisz po polsku. W grze **Ustawienia Uni > Zgłoś problem** wypełnia ten formularz za Ciebie. Sam GitHub pozostaje po angielsku: wpisz kilka słów na górze, w polu **Add a title**, a na końcu naciśnij **Create**. Może wcześniej wystarczy [Pomoc i rozwiązywanie problemów](https://github.com/fibo3090-code/uni-tf3/wiki/pl).'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'Raport z gry'
+      description: 'Wypełnia go gra. Jeśli jest pusty, wklej tu tekst z pliku `uni_report.lua`. Na konsoli: zdjęcie karty raportu. Jeśli gra się nie otwiera, napisz „brak”.'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'Co się stało, a czego można było oczekiwać?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Obrazki lub pliki awarii'
+      description: 'Przeciągnij je tutaj. Pliki awarii mogą zawierać nazwę Twojego konta Windows.'

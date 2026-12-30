@@ -1,0 +1,25 @@
+name: '繁體中文: 報告問題'
+description: '功能不正常、顯示不對、執行緩慢或崩潰。'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: '本頁面是公開的。請用中文書寫。在遊戲中，**Uni 設定 > 報告問題** 會替你填好這張表單。GitHub 介面仍為英文：請在上方的 **Add a title** 中寫幾個字作為標題，最後點擊 **Create**。在此之前，[說明與疑難排解](https://github.com/fibo3090-code/uni-tf3/wiki/zh-tw)也許就能解決問題。'
+  - type: textarea
+    id: line
+    attributes:
+      label: '遊戲產生的報告'
+      description: '由遊戲自動填寫。如果是空的，請把 `uni_report.lua` 的內容貼到這裡。主機玩家：上傳報告卡片的照片。如果遊戲打不開，請寫「無」。'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: '發生了什麼？你原本期望怎樣？'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: '圖片或崩潰檔案'
+      description: '拖到這裡。崩潰檔案可能含有你的 Windows 帳戶名。'

@@ -1,0 +1,25 @@
+name: 'Deutsch: Problem melden'
+description: 'Etwas funktioniert nicht, sieht falsch aus, ist langsam oder stürzt ab.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Diese Seite ist öffentlich. Schreib auf Deutsch. Im Spiel füllt **Uni-Einstellungen > Problem melden** dieses Formular für dich aus. GitHub selbst bleibt auf Englisch: Schreib oben unter **Add a title** ein paar Worte und klicke zum Schluss auf **Create**. Vielleicht hilft vorher schon [Hilfe und Fehlersuche](https://github.com/fibo3090-code/uni-tf3/wiki/de).'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'Der Bericht aus dem Spiel'
+      description: 'Das Spiel füllt ihn aus. Ist er leer, füge hier den Text von `uni_report.lua` ein. Auf einer Konsole: ein Foto der Berichtskarte. Lässt sich das Spiel nicht öffnen, schreib „keiner“.'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'Was ist passiert, und was hast du erwartet?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Bilder oder Absturzdateien'
+      description: 'Zieh sie hierher. Absturzdateien können den Namen deines Windows-Kontos enthalten.'

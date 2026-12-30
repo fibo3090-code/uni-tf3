@@ -1,0 +1,25 @@
+name: 'Español: Informar de un problema'
+description: 'Algo no funciona, se ve mal, va lento o cierra el juego.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Esta página es pública. Escribe en español. En el juego, **Ajustes de Uni > Informar de un problema** rellena este formulario por ti. GitHub sigue en inglés: escribe unas palabras arriba, en **Add a title**, y al final pulsa **Create**. Antes, quizá lo resuelva [Ayuda y solución de problemas](https://github.com/fibo3090-code/uni-tf3/wiki/es).'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'El informe del juego'
+      description: 'Lo rellena el juego. Si está vacío, pega aquí el texto de `uni_report.lua`. En consola: una foto de la tarjeta del informe. Si el juego no se abre, escribe «ninguno».'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: '¿Qué ha pasado y qué esperabas?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Imágenes o archivos del cierre del juego'
+      description: 'Arrástralos aquí. Los archivos del cierre pueden contener el nombre de tu cuenta de Windows.'

@@ -1,0 +1,25 @@
+name: 'Italiano: Segnala un problema'
+description: 'Qualcosa non funziona, si vede male, è lento o fa chiudere il gioco.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Questa pagina è pubblica. Scrivi in italiano. Nel gioco, **Impostazioni di Uni > Segnala un problema** compila questo modulo per te. GitHub resta in inglese: scrivi qualche parola in alto, in **Add a title**, e alla fine premi **Create**. Prima, forse basta [Aiuto e risoluzione dei problemi](https://github.com/fibo3090-code/uni-tf3/wiki/it).'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'Il rapporto del gioco'
+      description: 'Lo compila il gioco. Se è vuoto, incolla qui il testo di `uni_report.lua`. Su console: una foto della scheda del rapporto. Se il gioco non si apre, scrivi "nessuno".'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'Cosa è successo, e cosa ti aspettavi?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Immagini o file dell''arresto'
+      description: 'Trascinali qui. I file dell''arresto possono contenere il nome del tuo account Windows.'

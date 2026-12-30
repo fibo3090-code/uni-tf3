@@ -1,0 +1,28 @@
+# Copies the wiki folder into the wiki, so that its pages can be corrected by pull request.
+# Pages written directly in the wiki stay, unless they have the same name.
+name: Wiki
+on:
+  push:
+    branches: [main]
+    paths: [wiki/**, .github/workflows/wiki.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: wiki
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone --quiet --depth 1 "https://github.com/$GITHUB_REPOSITORY" code
+          git clone --quiet "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.wiki.git" wiki
+          cp code/wiki/*.md wiki/
+          cd wiki
+          git add --all
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "Pages of the wiki folder, $GITHUB_SHA"
+          git push --quiet

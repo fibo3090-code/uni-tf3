@@ -1,0 +1,25 @@
+name: 'Русский: Сообщить о проблеме'
+description: 'Что-то не работает, выглядит неправильно, тормозит или вызывает сбой.'
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 'Эта страница открыта для всех. Пишите по-русски. В игре **Настройки Uni > Сообщить о проблеме** заполняет эту форму за вас. Сам GitHub остаётся на английском: напишите несколько слов вверху, в поле **Add a title**, а в конце нажмите **Create**. Возможно, сначала поможет раздел [Помощь и решение проблем](https://github.com/fibo3090-code/uni-tf3/wiki/ru).'
+  - type: textarea
+    id: line
+    attributes:
+      label: 'Отчёт из игры'
+      description: 'Его заполняет игра. Если поле пустое, вставьте сюда текст файла `uni_report.lua`. На консоли: фотография карточки отчёта. Если игра не открывается, напишите «нет».'
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 'Что произошло и чего вы ожидали?'
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: 'Картинки или файлы сбоя'
+      description: 'Перетащите их сюда. В файлах сбоя может быть имя вашей учётной записи Windows.'
