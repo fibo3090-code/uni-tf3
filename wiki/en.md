@@ -4,30 +4,30 @@
 
 **[Report a problem](https://github.com/fibo3090-code/uni-tf3/issues/new?template=en.yml)**
 
-Uni is not released yet: this guide describes the first release. Names in _italics_ are those of the game in English.
+Uni is not released yet: this guide describes the first release. Names in *italics* are those of the game in English.
 
 ## The game crashes or freezes
 
-1. Start the game again and load a save made **before** the problem. For the automatic saves: _Load Game_, then the settings icon on the card of your game.
+1. Start the game again and load a save made **before** the problem. For the automatic saves: *Load Game*, then the settings icon on the card of your game.
 2. If it happens again at the same moment, [look for the mod at fault](#fault).
 3. In both cases, [send a report](#report) with the [crash files](#files). After a crash, Uni marks its button with a dot and offers to help you.
 
 ## The game does not start
 
-1. **Check the game's files.** Steam: right-click the game, _Properties_, then the option that verifies the files. Epic: the three dots beside the game, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Check the game's files.** Steam: right-click the game, *Properties*, then the option that verifies the files. Epic: the three dots beside the game, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Update the driver** of your graphics card.
 3. **With the game closed, delete the `shader_cache` folder.** It is beside [`crash_dump`](#files), and the game makes it again. Delete nothing else there: your saves are in the same place.
 
 ## A saved game does not load
 
-- **The _Load Game_ button is grey:** a mod is probably missing. Click the settings icon on the card of the game, look at its list of mods, and subscribe to the missing one again.
-- **The game crashes while loading:** turn all the mods off for this load, sign out of the _Mod Hub_ and start the game again. This is only a test: **do not save over your game**, without its mods it can be damaged.
+- **The *Load Game* button is grey:** a mod is probably missing. Click the settings icon on the card of the game, look at its list of mods, and subscribe to the missing one again.
+- **The game crashes while loading:** turn all the mods off for this load, sign out of the *Mod Hub* and start the game again. This is only a test: **do not save over your game**, without its mods it can be damaged.
 
 ## Uni does not show up
 
-- **Subscribing is not enough:** a mod is activated for each game. New game: the _Add Mods_ tab, then _Activate_. Existing game: the settings icon on its card, then the list of mods.
+- **Subscribing is not enough:** a mod is activated for each game. New game: the *Add Mods* tab, then *Activate*. Existing game: the settings icon on its card, then the list of mods.
 - **Activate Uni Core too.** Every other Uni mod needs it.
-- **The download fails (error 20997):** in the _Mod Hub_, click your name, sign out, then sign in again.
+- **The download fails (error 20997):** in the *Mod Hub*, click your name, sign out, then sign in again.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni is not released yet: this guide describes the first release. Names in _itali
 
 ## Find the crash files
 
-In Uni's report window, **Open the crash folder**. Without Uni: the game's _Settings_, _Advanced_, _Open User Data Folder_, then the `crash_dump` folder. If the game does not open, look here:
+In Uni's report window, **Open the crash folder**. Without Uni: the game's *Settings*, *Advanced*, *Open User Data Folder*, then the `crash_dump` folder. If the game does not open, look here:
 
 | | |
 |---|---|

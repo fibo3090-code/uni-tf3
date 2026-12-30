@@ -4,30 +4,30 @@
 
 **[Zgłoś problem](https://github.com/fibo3090-code/uni-tf3/issues/new?template=pl.yml)**
 
-Uni jeszcze się nie ukazało: ten poradnik opisuje pierwszą wersję. Nazwy pisane _kursywą_ pochodzą z angielskiej wersji gry.
+Uni jeszcze się nie ukazało: ten poradnik opisuje pierwszą wersję. Nazwy pisane *kursywą* pochodzą z angielskiej wersji gry.
 
 ## Gra się zamyka lub zawiesza
 
-1. Uruchom grę ponownie i wczytaj zapis **sprzed** problemu. Zapisy automatyczne: _Load Game_, a potem ikona ustawień na karcie Twojej gry.
+1. Uruchom grę ponownie i wczytaj zapis **sprzed** problemu. Zapisy automatyczne: *Load Game*, a potem ikona ustawień na karcie Twojej gry.
 2. Jeśli zdarzy się to znowu w tym samym momencie, [poszukaj winnego moda](#fault).
 3. W obu przypadkach [wyślij raport](#report) z [plikami awarii](#files). Po awarii Uni pokazuje kropkę na swoim przycisku i proponuje pomoc.
 
 ## Gra się nie uruchamia
 
-1. **Sprawdź pliki gry.** Steam: prawy przycisk myszy na grze, _Properties_, potem opcja sprawdzania plików. Epic: trzy kropki obok gry, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Sprawdź pliki gry.** Steam: prawy przycisk myszy na grze, *Properties*, potem opcja sprawdzania plików. Epic: trzy kropki obok gry, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Zaktualizuj sterownik** karty graficznej.
 3. **Przy zamkniętej grze usuń folder `shader_cache`.** Jest obok [`crash_dump`](#files), a gra utworzy go na nowo. Nie usuwaj tam niczego innego: w tym samym miejscu są Twoje zapisy.
 
 ## Zapis gry się nie wczytuje
 
-- **Przycisk _Load Game_ jest szary:** prawdopodobnie brakuje moda. Kliknij ikonę ustawień na karcie gry, sprawdź listę modów i zasubskrybuj brakujący ponownie.
-- **Gra zamyka się podczas wczytywania:** wyłącz na tę próbę wszystkie mody, wyloguj się z _Mod Hub_ i uruchom grę ponownie. To tylko test: **nie nadpisuj swojego zapisu**, bez modów może się uszkodzić.
+- **Przycisk *Load Game* jest szary:** prawdopodobnie brakuje moda. Kliknij ikonę ustawień na karcie gry, sprawdź listę modów i zasubskrybuj brakujący ponownie.
+- **Gra zamyka się podczas wczytywania:** wyłącz na tę próbę wszystkie mody, wyloguj się z *Mod Hub* i uruchom grę ponownie. To tylko test: **nie nadpisuj swojego zapisu**, bez modów może się uszkodzić.
 
 ## Uni się nie pojawia
 
-- **Subskrypcja nie wystarczy:** mod włącza się osobno w każdej grze. Nowa gra: karta _Add Mods_, potem _Activate_. Istniejąca gra: ikona ustawień na jej karcie, potem lista modów.
+- **Subskrypcja nie wystarczy:** mod włącza się osobno w każdej grze. Nowa gra: karta *Add Mods*, potem *Activate*. Istniejąca gra: ikona ustawień na jej karcie, potem lista modów.
 - **Włącz też Uni Core.** Potrzebują go wszystkie inne mody Uni.
-- **Pobieranie się nie udaje (błąd 20997):** w _Mod Hub_ kliknij swoją nazwę, wyloguj się i zaloguj ponownie.
+- **Pobieranie się nie udaje (błąd 20997):** w *Mod Hub* kliknij swoją nazwę, wyloguj się i zaloguj ponownie.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni jeszcze się nie ukazało: ten poradnik opisuje pierwszą wersję. Nazwy pis
 
 ## Jak znaleźć pliki awarii
 
-W oknie raportu Uni: **Otwórz folder awarii**. Bez Uni: _Settings_ gry, _Advanced_, _Open User Data Folder_, potem folder `crash_dump`. Jeśli gra się nie otwiera, szukaj tutaj:
+W oknie raportu Uni: **Otwórz folder awarii**. Bez Uni: *Settings* gry, *Advanced*, *Open User Data Folder*, potem folder `crash_dump`. Jeśli gra się nie otwiera, szukaj tutaj:
 
 | | |
 |---|---|

@@ -4,30 +4,30 @@
 
 **[Segnala un problema](https://github.com/fibo3090-code/uni-tf3/issues/new?template=it.yml)**
 
-Uni non è ancora uscito: questa guida descrive la prima versione. I nomi in _corsivo_ sono quelli del gioco in inglese.
+Uni non è ancora uscito: questa guida descrive la prima versione. I nomi in *corsivo* sono quelli del gioco in inglese.
 
 ## Il gioco si chiude o si blocca
 
-1. Riavvia il gioco e carica un salvataggio fatto **prima** del problema. Per i salvataggi automatici: _Load Game_, poi l'icona delle impostazioni sulla scheda della tua partita.
+1. Riavvia il gioco e carica un salvataggio fatto **prima** del problema. Per i salvataggi automatici: *Load Game*, poi l'icona delle impostazioni sulla scheda della tua partita.
 2. Se succede di nuovo nello stesso momento, [cerca il mod responsabile](#fault).
 3. In entrambi i casi, [invia un rapporto](#report) con i [file dell'arresto](#files). Dopo un arresto, Uni mette un punto sul suo pulsante e ti propone aiuto.
 
 ## Il gioco non parte
 
-1. **Controlla i file del gioco.** Steam: clic destro sul gioco, _Properties_, poi l'opzione che verifica i file. Epic: i tre punti accanto al gioco, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Controlla i file del gioco.** Steam: clic destro sul gioco, *Properties*, poi l'opzione che verifica i file. Epic: i tre punti accanto al gioco, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Aggiorna il driver** della scheda grafica.
 3. **A gioco chiuso, elimina la cartella `shader_cache`.** È accanto a [`crash_dump`](#files) e il gioco la ricrea. Non eliminare altro lì: i tuoi salvataggi sono nello stesso posto.
 
 ## Una partita non si carica
 
-- **Il pulsante _Load Game_ è grigio:** probabilmente manca un mod. Clicca sull'icona delle impostazioni della scheda della partita, guarda l'elenco dei mod e iscriviti di nuovo a quello che manca.
-- **Il gioco si chiude durante il caricamento:** disattiva tutti i mod per questo caricamento, esci dall'account nel _Mod Hub_ e riavvia il gioco. È solo una prova: **non salvare sopra la tua partita**, senza i suoi mod può danneggiarsi.
+- **Il pulsante *Load Game* è grigio:** probabilmente manca un mod. Clicca sull'icona delle impostazioni della scheda della partita, guarda l'elenco dei mod e iscriviti di nuovo a quello che manca.
+- **Il gioco si chiude durante il caricamento:** disattiva tutti i mod per questo caricamento, esci dall'account nel *Mod Hub* e riavvia il gioco. È solo una prova: **non salvare sopra la tua partita**, senza i suoi mod può danneggiarsi.
 
 ## Uni non compare
 
-- **Iscriversi non basta:** un mod si attiva per ogni partita. Nuova partita: la scheda _Add Mods_, poi _Activate_. Partita esistente: l'icona delle impostazioni sulla sua scheda, poi l'elenco dei mod.
+- **Iscriversi non basta:** un mod si attiva per ogni partita. Nuova partita: la scheda *Add Mods*, poi *Activate*. Partita esistente: l'icona delle impostazioni sulla sua scheda, poi l'elenco dei mod.
 - **Attiva anche Uni Core.** Tutti gli altri mod Uni ne hanno bisogno.
-- **Il download non riesce (errore 20997):** nel _Mod Hub_ clicca sul tuo nome, esci e poi accedi di nuovo.
+- **Il download non riesce (errore 20997):** nel *Mod Hub* clicca sul tuo nome, esci e poi accedi di nuovo.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni non è ancora uscito: questa guida descrive la prima versione. I nomi in _co
 
 ## Trovare i file dell'arresto
 
-Nella finestra del rapporto di Uni, **Apri la cartella degli arresti**. Senza Uni: _Settings_ del gioco, _Advanced_, _Open User Data Folder_, poi la cartella `crash_dump`. Se il gioco non si apre, cerca qui:
+Nella finestra del rapporto di Uni, **Apri la cartella degli arresti**. Senza Uni: *Settings* del gioco, *Advanced*, *Open User Data Folder*, poi la cartella `crash_dump`. Se il gioco non si apre, cerca qui:
 
 | | |
 |---|---|

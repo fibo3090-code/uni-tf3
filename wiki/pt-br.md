@@ -4,30 +4,30 @@
 
 **[Relatar um problema](https://github.com/fibo3090-code/uni-tf3/issues/new?template=pt-br.yml)**
 
-O Uni ainda não foi lançado: este guia descreve a primeira versão. Os nomes em _itálico_ são os do jogo em inglês.
+O Uni ainda não foi lançado: este guia descreve a primeira versão. Os nomes em *itálico* são os do jogo em inglês.
 
 ## O jogo trava ou congela
 
-1. Abra o jogo de novo e carregue um jogo salvo **antes** do problema. Para os salvamentos automáticos: _Load Game_ e depois o ícone de configurações no cartão do seu jogo.
+1. Abra o jogo de novo e carregue um jogo salvo **antes** do problema. Para os salvamentos automáticos: *Load Game* e depois o ícone de configurações no cartão do seu jogo.
 2. Se acontecer de novo no mesmo momento, [procure o mod culpado](#fault).
 3. Nos dois casos, [envie um relatório](#report) com os [arquivos do travamento](#files). Depois de um travamento, o Uni mostra um ponto no botão dele e oferece ajuda.
 
 ## O jogo não abre
 
-1. **Verifique os arquivos do jogo.** Steam: clique com o botão direito no jogo, _Properties_, depois a opção que verifica os arquivos. Epic: os três pontos ao lado do jogo, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Verifique os arquivos do jogo.** Steam: clique com o botão direito no jogo, *Properties*, depois a opção que verifica os arquivos. Epic: os três pontos ao lado do jogo, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Atualize o driver** da placa de vídeo.
 3. **Com o jogo fechado, apague a pasta `shader_cache`.** Ela fica ao lado de [`crash_dump`](#files), e o jogo a cria de novo. Não apague mais nada ali: seus jogos salvos estão no mesmo lugar.
 
 ## Um jogo salvo não carrega
 
-- **O botão _Load Game_ está cinza:** provavelmente falta um mod. Clique no ícone de configurações do cartão do jogo, veja a lista de mods e inscreva-se de novo no que falta.
-- **O jogo trava ao carregar:** desative todos os mods para este carregamento, saia da conta no _Mod Hub_ e abra o jogo de novo. É só um teste: **não salve por cima do seu jogo**, sem os mods ele pode ser danificado.
+- **O botão *Load Game* está cinza:** provavelmente falta um mod. Clique no ícone de configurações do cartão do jogo, veja a lista de mods e inscreva-se de novo no que falta.
+- **O jogo trava ao carregar:** desative todos os mods para este carregamento, saia da conta no *Mod Hub* e abra o jogo de novo. É só um teste: **não salve por cima do seu jogo**, sem os mods ele pode ser danificado.
 
 ## O Uni não aparece
 
-- **Inscrever-se não basta:** um mod é ativado em cada jogo. Jogo novo: a aba _Add Mods_ e depois _Activate_. Jogo existente: o ícone de configurações do cartão e depois a lista de mods.
+- **Inscrever-se não basta:** um mod é ativado em cada jogo. Jogo novo: a aba *Add Mods* e depois *Activate*. Jogo existente: o ícone de configurações do cartão e depois a lista de mods.
 - **Ative também o Uni Core.** Todos os outros mods do Uni precisam dele.
-- **O download falha (erro 20997):** no _Mod Hub_, clique no seu nome, saia da conta e entre de novo.
+- **O download falha (erro 20997):** no *Mod Hub*, clique no seu nome, saia da conta e entre de novo.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ O Uni ainda não foi lançado: este guia descreve a primeira versão. Os nomes e
 
 ## Encontrar os arquivos do travamento
 
-Na janela de relatório do Uni, **Abrir a pasta de travamentos**. Sem o Uni: _Settings_ do jogo, _Advanced_, _Open User Data Folder_, depois a pasta `crash_dump`. Se o jogo não abrir, procure aqui:
+Na janela de relatório do Uni, **Abrir a pasta de travamentos**. Sem o Uni: *Settings* do jogo, *Advanced*, *Open User Data Folder*, depois a pasta `crash_dump`. Se o jogo não abrir, procure aqui:
 
 | | |
 |---|---|

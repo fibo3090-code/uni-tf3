@@ -4,30 +4,30 @@
 
 **[Problem melden](https://github.com/fibo3090-code/uni-tf3/issues/new?template=de.yml)**
 
-Uni ist noch nicht erschienen: Diese Anleitung beschreibt die erste Version. _Kursive_ Namen sind die des Spiels auf Englisch.
+Uni ist noch nicht erschienen: Diese Anleitung beschreibt die erste Version. *Kursive* Namen sind die des Spiels auf Englisch.
 
 ## Das Spiel stürzt ab oder friert ein
 
-1. Starte das Spiel neu und lade einen Spielstand von **vor** dem Problem. Automatische Spielstände: _Load Game_, dann das Einstellungssymbol auf der Karte deines Spiels.
+1. Starte das Spiel neu und lade einen Spielstand von **vor** dem Problem. Automatische Spielstände: *Load Game*, dann das Einstellungssymbol auf der Karte deines Spiels.
 2. Passiert es im selben Moment wieder, [suche den Mod, der schuld ist](#fault).
 3. Schick in beiden Fällen [einen Bericht](#report) mit den [Absturzdateien](#files). Nach einem Absturz zeigt Uni einen Punkt auf seinem Knopf und bietet Hilfe an.
 
 ## Das Spiel startet nicht
 
-1. **Prüfe die Spieldateien.** Steam: Rechtsklick auf das Spiel, _Properties_, dann die Option zum Überprüfen der Dateien. Epic: die drei Punkte neben dem Spiel, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Prüfe die Spieldateien.** Steam: Rechtsklick auf das Spiel, *Properties*, dann die Option zum Überprüfen der Dateien. Epic: die drei Punkte neben dem Spiel, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Aktualisiere den Treiber** deiner Grafikkarte.
 3. **Lösche bei geschlossenem Spiel den Ordner `shader_cache`.** Er liegt neben [`crash_dump`](#files), und das Spiel legt ihn neu an. Lösche dort nichts anderes: Deine Spielstände liegen am selben Ort.
 
 ## Ein Spielstand lässt sich nicht laden
 
-- **Der Knopf _Load Game_ ist grau:** Wahrscheinlich fehlt ein Mod. Klicke auf das Einstellungssymbol auf der Karte des Spiels, sieh dir die Mod-Liste an und abonniere den fehlenden Mod neu.
-- **Das Spiel stürzt beim Laden ab:** Schalte für diesen Versuch alle Mods aus, melde dich im _Mod Hub_ ab und starte das Spiel neu. Das ist nur ein Test: **Überschreibe deinen Spielstand nicht**, ohne seine Mods kann er beschädigt werden.
+- **Der Knopf *Load Game* ist grau:** Wahrscheinlich fehlt ein Mod. Klicke auf das Einstellungssymbol auf der Karte des Spiels, sieh dir die Mod-Liste an und abonniere den fehlenden Mod neu.
+- **Das Spiel stürzt beim Laden ab:** Schalte für diesen Versuch alle Mods aus, melde dich im *Mod Hub* ab und starte das Spiel neu. Das ist nur ein Test: **Überschreibe deinen Spielstand nicht**, ohne seine Mods kann er beschädigt werden.
 
 ## Uni erscheint nicht
 
-- **Abonnieren reicht nicht:** Ein Mod wird für jedes Spiel aktiviert. Neues Spiel: der Reiter _Add Mods_, dann _Activate_. Vorhandenes Spiel: das Einstellungssymbol auf seiner Karte, dann die Mod-Liste.
+- **Abonnieren reicht nicht:** Ein Mod wird für jedes Spiel aktiviert. Neues Spiel: der Reiter *Add Mods*, dann *Activate*. Vorhandenes Spiel: das Einstellungssymbol auf seiner Karte, dann die Mod-Liste.
 - **Aktiviere auch Uni Core.** Alle anderen Uni-Mods brauchen ihn.
-- **Der Download schlägt fehl (Fehler 20997):** Klicke im _Mod Hub_ auf deinen Namen, melde dich ab und wieder an.
+- **Der Download schlägt fehl (Fehler 20997):** Klicke im *Mod Hub* auf deinen Namen, melde dich ab und wieder an.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni ist noch nicht erschienen: Diese Anleitung beschreibt die erste Version. _Ku
 
 ## Die Absturzdateien finden
 
-Im Berichtsfenster von Uni: **Absturzordner öffnen**. Ohne Uni: _Settings_ des Spiels, _Advanced_, _Open User Data Folder_, dann der Ordner `crash_dump`. Lässt sich das Spiel nicht öffnen, sieh hier nach:
+Im Berichtsfenster von Uni: **Absturzordner öffnen**. Ohne Uni: *Settings* des Spiels, *Advanced*, *Open User Data Folder*, dann der Ordner `crash_dump`. Lässt sich das Spiel nicht öffnen, sieh hier nach:
 
 | | |
 |---|---|

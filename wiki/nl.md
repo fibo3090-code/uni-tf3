@@ -4,30 +4,30 @@
 
 **[Een probleem melden](https://github.com/fibo3090-code/uni-tf3/issues/new?template=nl.yml)**
 
-Uni is nog niet uitgebracht: deze gids beschrijft de eerste versie. _Cursieve_ namen zijn die van het spel in het Engels.
+Uni is nog niet uitgebracht: deze gids beschrijft de eerste versie. *Cursieve* namen zijn die van het spel in het Engels.
 
 ## Het spel crasht of loopt vast
 
-1. Start het spel opnieuw en laad een opgeslagen spel van **vóór** het probleem. Voor automatisch opgeslagen spellen: _Load Game_, dan het instellingenpictogram op de kaart van je spel.
+1. Start het spel opnieuw en laad een opgeslagen spel van **vóór** het probleem. Voor automatisch opgeslagen spellen: *Load Game*, dan het instellingenpictogram op de kaart van je spel.
 2. Gebeurt het op hetzelfde moment weer, [zoek dan de mod die het veroorzaakt](#fault).
 3. Stuur in beide gevallen [een rapport](#report) met de [crashbestanden](#files). Na een crash zet Uni een stip op zijn knop en biedt het hulp aan.
 
 ## Het spel start niet
 
-1. **Controleer de spelbestanden.** Steam: klik met rechts op het spel, _Properties_, dan de optie die de bestanden controleert. Epic: de drie puntjes naast het spel, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Controleer de spelbestanden.** Steam: klik met rechts op het spel, *Properties*, dan de optie die de bestanden controleert. Epic: de drie puntjes naast het spel, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Werk het stuurprogramma** van je videokaart bij.
 3. **Verwijder met het spel gesloten de map `shader_cache`.** Die staat naast [`crash_dump`](#files) en het spel maakt hem opnieuw. Verwijder daar niets anders: je opgeslagen spellen staan op dezelfde plek.
 
 ## Een opgeslagen spel laadt niet
 
-- **De knop _Load Game_ is grijs:** er ontbreekt waarschijnlijk een mod. Klik op het instellingenpictogram op de kaart van het spel, bekijk de lijst met mods en abonneer je opnieuw op de ontbrekende mod.
-- **Het spel crasht tijdens het laden:** zet voor deze keer alle mods uit, meld je af bij de _Mod Hub_ en start het spel opnieuw. Dit is alleen een test: **sla niet op over je eigen spel heen**, zonder zijn mods kan het beschadigd raken.
+- **De knop *Load Game* is grijs:** er ontbreekt waarschijnlijk een mod. Klik op het instellingenpictogram op de kaart van het spel, bekijk de lijst met mods en abonneer je opnieuw op de ontbrekende mod.
+- **Het spel crasht tijdens het laden:** zet voor deze keer alle mods uit, meld je af bij de *Mod Hub* en start het spel opnieuw. Dit is alleen een test: **sla niet op over je eigen spel heen**, zonder zijn mods kan het beschadigd raken.
 
 ## Uni verschijnt niet
 
-- **Abonneren is niet genoeg:** een mod activeer je per spel. Nieuw spel: het tabblad _Add Mods_, dan _Activate_. Bestaand spel: het instellingenpictogram op de kaart, dan de lijst met mods.
+- **Abonneren is niet genoeg:** een mod activeer je per spel. Nieuw spel: het tabblad *Add Mods*, dan *Activate*. Bestaand spel: het instellingenpictogram op de kaart, dan de lijst met mods.
 - **Activeer ook Uni Core.** Alle andere Uni-mods hebben die nodig.
-- **Het downloaden mislukt (fout 20997):** klik in de _Mod Hub_ op je naam, meld je af en weer aan.
+- **Het downloaden mislukt (fout 20997):** klik in de *Mod Hub* op je naam, meld je af en weer aan.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni is nog niet uitgebracht: deze gids beschrijft de eerste versie. _Cursieve_ n
 
 ## De crashbestanden vinden
 
-In het rapportvenster van Uni: **Crashmap openen**. Zonder Uni: _Settings_ van het spel, _Advanced_, _Open User Data Folder_, dan de map `crash_dump`. Opent het spel niet, kijk dan hier:
+In het rapportvenster van Uni: **Crashmap openen**. Zonder Uni: *Settings* van het spel, *Advanced*, *Open User Data Folder*, dan de map `crash_dump`. Opent het spel niet, kijk dan hier:
 
 | | |
 |---|---|

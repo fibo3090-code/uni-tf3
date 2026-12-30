@@ -4,30 +4,30 @@
 
 **[Signaler un problème](https://github.com/fibo3090-code/uni-tf3/issues/new?template=fr.yml)**
 
-Uni n'est pas encore sorti : ce guide décrit la première version. Les noms en _italique_ sont ceux du jeu en anglais.
+Uni n'est pas encore sorti : ce guide décrit la première version. Les noms en *italique* sont ceux du jeu en anglais.
 
 ## Le jeu plante ou se fige
 
-1. Relancez le jeu et chargez une sauvegarde faite **avant** le problème. Pour les sauvegardes automatiques : _Load Game_, puis l'icône de réglages sur la carte de votre partie.
+1. Relancez le jeu et chargez une sauvegarde faite **avant** le problème. Pour les sauvegardes automatiques : *Load Game*, puis l'icône de réglages sur la carte de votre partie.
 2. Si cela recommence au même moment, [cherchez le mod en cause](#fault).
 3. Dans les deux cas, [envoyez un rapport](#report) avec les [fichiers de plantage](#files). Après un plantage, Uni met un point sur son bouton et propose de vous aider.
 
 ## Le jeu ne démarre pas
 
-1. **Vérifiez les fichiers du jeu.** Steam : clic droit sur le jeu, _Properties_, puis l'option qui vérifie les fichiers. Epic : les trois points à côté du jeu, _Verify_. GOG Galaxy : _Manage Installation_, _Verify / Repair_.
+1. **Vérifiez les fichiers du jeu.** Steam : clic droit sur le jeu, *Properties*, puis l'option qui vérifie les fichiers. Epic : les trois points à côté du jeu, *Verify*. GOG Galaxy : *Manage Installation*, *Verify / Repair*.
 2. **Mettez à jour le pilote** de votre carte graphique.
 3. **Jeu fermé, supprimez le dossier `shader_cache`.** Il est à côté de [`crash_dump`](#files), et le jeu le refait. Ne supprimez rien d'autre à cet endroit : vos sauvegardes y sont aussi.
 
 ## Une partie ne se charge pas
 
-- **Le bouton _Load Game_ est gris :** il manque sans doute un mod. Cliquez sur l'icône de réglages de la carte de la partie, regardez sa liste de mods et abonnez-vous de nouveau à celui qui manque.
-- **Le jeu plante au chargement :** désactivez tous les mods pour ce chargement, déconnectez-vous du _Mod Hub_ et relancez le jeu. Ce n'est qu'un essai : **n'enregistrez pas par-dessus votre partie**, sans ses mods elle peut être abîmée.
+- **Le bouton *Load Game* est gris :** il manque sans doute un mod. Cliquez sur l'icône de réglages de la carte de la partie, regardez sa liste de mods et abonnez-vous de nouveau à celui qui manque.
+- **Le jeu plante au chargement :** désactivez tous les mods pour ce chargement, déconnectez-vous du *Mod Hub* et relancez le jeu. Ce n'est qu'un essai : **n'enregistrez pas par-dessus votre partie**, sans ses mods elle peut être abîmée.
 
 ## Uni n'apparaît pas
 
-- **S'abonner ne suffit pas :** un mod s'active pour chaque partie. Nouvelle partie : l'onglet _Add Mods_, puis _Activate_. Partie existante : l'icône de réglages de sa carte, puis la liste des mods.
+- **S'abonner ne suffit pas :** un mod s'active pour chaque partie. Nouvelle partie : l'onglet *Add Mods*, puis *Activate*. Partie existante : l'icône de réglages de sa carte, puis la liste des mods.
 - **Activez aussi Uni Core.** Tous les autres mods Uni en ont besoin.
-- **Le téléchargement échoue (erreur 20997) :** dans le _Mod Hub_, cliquez sur votre nom, déconnectez-vous, puis reconnectez-vous.
+- **Le téléchargement échoue (erreur 20997) :** dans le *Mod Hub*, cliquez sur votre nom, déconnectez-vous, puis reconnectez-vous.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni n'est pas encore sorti : ce guide décrit la première version. Les noms en 
 
 ## Trouver les fichiers de plantage
 
-Dans la fenêtre de rapport d'Uni, **Ouvrir le dossier des plantages**. Sans Uni : _Settings_ du jeu, _Advanced_, _Open User Data Folder_, puis le dossier `crash_dump`. Si le jeu ne s'ouvre pas, cherchez ici :
+Dans la fenêtre de rapport d'Uni, **Ouvrir le dossier des plantages**. Sans Uni : *Settings* du jeu, *Advanced*, *Open User Data Folder*, puis le dossier `crash_dump`. Si le jeu ne s'ouvre pas, cherchez ici :
 
 | | |
 |---|---|

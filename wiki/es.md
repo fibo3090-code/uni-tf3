@@ -4,30 +4,30 @@
 
 **[Informar de un problema](https://github.com/fibo3090-code/uni-tf3/issues/new?template=es.yml)**
 
-Uni todavía no ha salido: esta guía describe la primera versión. Los nombres en _cursiva_ son los del juego en inglés.
+Uni todavía no ha salido: esta guía describe la primera versión. Los nombres en *cursiva* son los del juego en inglés.
 
 ## El juego se cierra o se congela
 
-1. Vuelve a abrir el juego y carga una partida guardada **antes** del problema. Para los guardados automáticos: _Load Game_ y luego el icono de ajustes en la tarjeta de tu partida.
+1. Vuelve a abrir el juego y carga una partida guardada **antes** del problema. Para los guardados automáticos: *Load Game* y luego el icono de ajustes en la tarjeta de tu partida.
 2. Si vuelve a pasar en el mismo momento, [busca el mod culpable](#fault).
 3. En ambos casos, [envía un informe](#report) con los [archivos del fallo](#files). Después de un cierre, Uni pone un punto en su botón y te ofrece ayuda.
 
 ## El juego no arranca
 
-1. **Comprueba los archivos del juego.** Steam: clic derecho en el juego, _Properties_, y la opción que verifica los archivos. Epic: los tres puntos junto al juego, _Verify_. GOG Galaxy: _Manage Installation_, _Verify / Repair_.
+1. **Comprueba los archivos del juego.** Steam: clic derecho en el juego, *Properties*, y la opción que verifica los archivos. Epic: los tres puntos junto al juego, *Verify*. GOG Galaxy: *Manage Installation*, *Verify / Repair*.
 2. **Actualiza el controlador** de tu tarjeta gráfica.
 3. **Con el juego cerrado, borra la carpeta `shader_cache`.** Está junto a [`crash_dump`](#files) y el juego la vuelve a crear. No borres nada más ahí: tus partidas están en el mismo sitio.
 
 ## Una partida no se carga
 
-- **El botón _Load Game_ está gris:** seguramente falta un mod. Haz clic en el icono de ajustes de la tarjeta de la partida, mira su lista de mods y vuelve a suscribirte al que falta.
-- **El juego se cierra al cargar:** desactiva todos los mods para esta carga, cierra la sesión del _Mod Hub_ y vuelve a abrir el juego. Es solo una prueba: **no guardes encima de tu partida**, sin sus mods puede dañarse.
+- **El botón *Load Game* está gris:** seguramente falta un mod. Haz clic en el icono de ajustes de la tarjeta de la partida, mira su lista de mods y vuelve a suscribirte al que falta.
+- **El juego se cierra al cargar:** desactiva todos los mods para esta carga, cierra la sesión del *Mod Hub* y vuelve a abrir el juego. Es solo una prueba: **no guardes encima de tu partida**, sin sus mods puede dañarse.
 
 ## Uni no aparece
 
-- **Suscribirse no basta:** un mod se activa en cada partida. Partida nueva: la pestaña _Add Mods_ y luego _Activate_. Partida existente: el icono de ajustes de su tarjeta y luego la lista de mods.
+- **Suscribirse no basta:** un mod se activa en cada partida. Partida nueva: la pestaña *Add Mods* y luego *Activate*. Partida existente: el icono de ajustes de su tarjeta y luego la lista de mods.
 - **Activa también Uni Core.** Todos los demás mods de Uni lo necesitan.
-- **La descarga falla (error 20997):** en el _Mod Hub_, haz clic en tu nombre, cierra la sesión y vuelve a iniciarla.
+- **La descarga falla (error 20997):** en el *Mod Hub*, haz clic en tu nombre, cierra la sesión y vuelve a iniciarla.
 
 <a name="fault"></a>
 
@@ -41,7 +41,7 @@ Uni todavía no ha salido: esta guía describe la primera versión. Los nombres 
 
 ## Encontrar los archivos del fallo
 
-En la ventana de informe de Uni, **Abrir la carpeta de fallos**. Sin Uni: _Settings_ del juego, _Advanced_, _Open User Data Folder_, y luego la carpeta `crash_dump`. Si el juego no se abre, busca aquí:
+En la ventana de informe de Uni, **Abrir la carpeta de fallos**. Sin Uni: *Settings* del juego, *Advanced*, *Open User Data Folder*, y luego la carpeta `crash_dump`. Si el juego no se abre, busca aquí:
 
 | | |
 |---|---|
