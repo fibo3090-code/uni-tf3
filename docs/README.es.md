@@ -13,7 +13,7 @@
 
 ## Lo primero que llega
 
-La primera versión tiene dos partes: **Uni Core**, la base común, y el mod de **líneas**, que da un número a cada línea y lo muestra en todas partes.
+La primera versión tiene dos partes: **Uni: Core**, la base común, y **Uni: Better Line Displays**, que da un número a cada línea y lo muestra en todas partes.
 
 ### Todas tus líneas en una ventana
 
@@ -43,8 +43,8 @@ _Imágenes tomadas en el juego, en francés, con una versión de prueba. La prim
 
 | Parte | Estado |
 |---|---|
-| Uni Core, la base común | Probándose en el juego |
-| Líneas: ventana, letreros, pantalla en la cabina | Probándose en el juego |
+| Uni: Core, la base común | Probándose en el juego |
+| Uni: Better Line Displays (ventana, letreros, pantalla en la cabina) | Probándose en el juego |
 | Explotación de líneas, estaciones, construcción de vías, mover y deshacer, mapa, red ferroviaria | En desarrollo, sin fecha |
 
 Una parte solo se describe aquí cuando ya se ha probado en el juego.

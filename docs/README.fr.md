@@ -13,7 +13,7 @@
 
 ## Ce qui arrive en premier
 
-La première version comprend deux parties : **Uni Core**, la base commune, et le mod des **lignes**, qui donne un numéro à chaque ligne et l'affiche partout.
+La première version comprend deux parties : **Uni: Core**, la base commune, et **Uni: Better Line Displays**, qui donne un numéro à chaque ligne et l'affiche partout.
 
 ### Toutes vos lignes dans une fenêtre
 
@@ -43,8 +43,8 @@ _Images prises dans le jeu avec une version d'essai. La première version peut �
 
 | Partie | État |
 |---|---|
-| Uni Core, la base commune | À l'essai dans le jeu |
-| Lignes : fenêtre, girouettes, affichage en cabine | À l'essai dans le jeu |
+| Uni: Core, la base commune | À l'essai dans le jeu |
+| Uni: Better Line Displays (fenêtre, girouettes, affichage en cabine) | À l'essai dans le jeu |
 | Exploitation des lignes, gares, construction des voies, déplacer et annuler, carte, réseau ferré | En cours d'écriture, sans date |
 
 Une partie n'est décrite ici qu'après avoir été essayée dans le jeu.

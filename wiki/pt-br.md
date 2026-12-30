@@ -26,7 +26,7 @@ O Uni ainda não foi lançado: este guia descreve a primeira versão. Os nomes e
 ## O Uni não aparece
 
 - **Inscrever-se não basta:** um mod é ativado em cada jogo. Jogo novo: a aba *Add Mods* e depois *Activate*. Jogo existente: o ícone de configurações do cartão e depois a lista de mods.
-- **Ative também o Uni Core.** Todos os outros mods do Uni precisam dele.
+- **Ative também o Uni: Core.** Todos os outros mods do Uni precisam dele.
 - **O download falha (erro 20997):** no *Mod Hub*, clique no seu nome, saia da conta e entre de novo.
 
 <a name="fault"></a>

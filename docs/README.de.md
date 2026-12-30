@@ -13,7 +13,7 @@
 
 ## Was zuerst kommt
 
-Die erste Version hat zwei Teile: **Uni Core**, die gemeinsame Grundlage, und den Mod für **Linien**, der jeder Linie eine Nummer gibt und sie überall anzeigt.
+Die erste Version hat zwei Teile: **Uni: Core**, die gemeinsame Grundlage, und **Uni: Better Line Displays**, der jeder Linie eine Nummer gibt und sie überall anzeigt.
 
 ### Alle Linien in einem Fenster
 
@@ -43,8 +43,8 @@ _Bilder aus dem Spiel, auf Französisch, mit einer Testversion. Die erste Versio
 
 | Teil | Stand |
 |---|---|
-| Uni Core, die gemeinsame Grundlage | Wird im Spiel getestet |
-| Linien: Fenster, Zielanzeigen, Anzeige im Führerstand | Wird im Spiel getestet |
+| Uni: Core, die gemeinsame Grundlage | Wird im Spiel getestet |
+| Uni: Better Line Displays (Fenster, Zielanzeigen, Anzeige im Führerstand) | Wird im Spiel getestet |
 | Linienbetrieb, Stationen, Gleisbau, Verschieben und Rückgängig, Karte, Schienennetz | In Arbeit, ohne Datum |
 
 Ein Teil wird hier erst beschrieben, wenn er im Spiel ausprobiert wurde.

@@ -26,7 +26,7 @@ Uni is nog niet uitgebracht: deze gids beschrijft de eerste versie. *Cursieve* n
 ## Uni verschijnt niet
 
 - **Abonneren is niet genoeg:** een mod activeer je per spel. Nieuw spel: het tabblad *Add Mods*, dan *Activate*. Bestaand spel: het instellingenpictogram op de kaart, dan de lijst met mods.
-- **Activeer ook Uni Core.** Alle andere Uni-mods hebben die nodig.
+- **Activeer ook Uni: Core.** Alle andere Uni-mods hebben die nodig.
 - **Het downloaden mislukt (fout 20997):** klik in de *Mod Hub* op je naam, meld je af en weer aan.
 
 <a name="fault"></a>

@@ -26,7 +26,7 @@ Uni is not released yet: this guide describes the first release. Names in *itali
 ## Uni does not show up
 
 - **Subscribing is not enough:** a mod is activated for each game. New game: the *Add Mods* tab, then *Activate*. Existing game: the settings icon on its card, then the list of mods.
-- **Activate Uni Core too.** Every other Uni mod needs it.
+- **Activate Uni: Core too.** Every other Uni mod needs it.
 - **The download fails (error 20997):** in the *Mod Hub*, click your name, sign out, then sign in again.
 
 <a name="fault"></a>

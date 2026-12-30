@@ -26,7 +26,7 @@ Uni jeszcze się nie ukazało: ten poradnik opisuje pierwszą wersję. Nazwy pis
 ## Uni się nie pojawia
 
 - **Subskrypcja nie wystarczy:** mod włącza się osobno w każdej grze. Nowa gra: karta *Add Mods*, potem *Activate*. Istniejąca gra: ikona ustawień na jej karcie, potem lista modów.
-- **Włącz też Uni Core.** Potrzebują go wszystkie inne mody Uni.
+- **Włącz też Uni: Core.** Potrzebują go wszystkie inne mody Uni.
 - **Pobieranie się nie udaje (błąd 20997):** w *Mod Hub* kliknij swoją nazwę, wyloguj się i zaloguj ponownie.
 
 <a name="fault"></a>

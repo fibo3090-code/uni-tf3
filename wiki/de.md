@@ -26,7 +26,7 @@ Uni ist noch nicht erschienen: Diese Anleitung beschreibt die erste Version. *Ku
 ## Uni erscheint nicht
 
 - **Abonnieren reicht nicht:** Ein Mod wird für jedes Spiel aktiviert. Neues Spiel: der Reiter *Add Mods*, dann *Activate*. Vorhandenes Spiel: das Einstellungssymbol auf seiner Karte, dann die Mod-Liste.
-- **Aktiviere auch Uni Core.** Alle anderen Uni-Mods brauchen ihn.
+- **Aktiviere auch Uni: Core.** Alle anderen Uni-Mods brauchen ihn.
 - **Der Download schlägt fehl (Fehler 20997):** Klicke im *Mod Hub* auf deinen Namen, melde dich ab und wieder an.
 
 <a name="fault"></a>

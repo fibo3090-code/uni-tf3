@@ -26,7 +26,7 @@ Uni n'est pas encore sorti : ce guide décrit la première version. Les noms en 
 ## Uni n'apparaît pas
 
 - **S'abonner ne suffit pas :** un mod s'active pour chaque partie. Nouvelle partie : l'onglet *Add Mods*, puis *Activate*. Partie existante : l'icône de réglages de sa carte, puis la liste des mods.
-- **Activez aussi Uni Core.** Tous les autres mods Uni en ont besoin.
+- **Activez aussi Uni: Core.** Tous les autres mods Uni en ont besoin.
 - **Le téléchargement échoue (erreur 20997) :** dans le *Mod Hub*, cliquez sur votre nom, déconnectez-vous, puis reconnectez-vous.
 
 <a name="fault"></a>

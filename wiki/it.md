@@ -26,7 +26,7 @@ Uni non è ancora uscito: questa guida descrive la prima versione. I nomi in *co
 ## Uni non compare
 
 - **Iscriversi non basta:** un mod si attiva per ogni partita. Nuova partita: la scheda *Add Mods*, poi *Activate*. Partita esistente: l'icona delle impostazioni sulla sua scheda, poi l'elenco dei mod.
-- **Attiva anche Uni Core.** Tutti gli altri mod Uni ne hanno bisogno.
+- **Attiva anche Uni: Core.** Tutti gli altri mod Uni ne hanno bisogno.
 - **Il download non riesce (errore 20997):** nel *Mod Hub* clicca sul tuo nome, esci e poi accedi di nuovo.
 
 <a name="fault"></a>
