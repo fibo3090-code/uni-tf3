@@ -13,7 +13,7 @@
 
 ## What comes first
 
-The first release has two parts: **Uni Core**, the shared base, and the **lines** mod, which gives each line one number and shows it everywhere.
+The first release has two parts: **Uni: Core**, the shared base, and **Uni: Better Line Displays**, which gives each line one number and shows it everywhere.
 
 ### All your lines in one window
 
@@ -43,8 +43,8 @@ _Pictures taken in the game, in French, with a test version. The first release m
 
 | Part | State |
 |---|---|
-| Uni Core, the shared base | Being tested in the game |
-| Lines: window, signs, cab display | Being tested in the game |
+| Uni: Core, the shared base | Being tested in the game |
+| Uni: Better Line Displays (window, signs, cab display) | Being tested in the game |
 | Line operations, stations, track building, moving and undoing, map, rail network | Being written, no date |
 
 A part is described here only once it has been tried in the game.

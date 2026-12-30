@@ -13,7 +13,7 @@
 
 ## Wat er eerst komt
 
-De eerste versie heeft twee delen: **Uni Core**, de gedeelde basis, en de mod voor **lijnen**, die elke lijn een nummer geeft en dat overal toont.
+De eerste versie heeft twee delen: **Uni: Core**, de gedeelde basis, en **Uni: Better Line Displays**, die elke lijn een nummer geeft en dat overal toont.
 
 ### Al je lijnen in één venster
 
@@ -43,8 +43,8 @@ _Afbeeldingen uit het spel, in het Frans, met een testversie. De eerste versie k
 
 | Onderdeel | Stand |
 |---|---|
-| Uni Core, de gedeelde basis | Wordt in het spel getest |
-| Lijnen: venster, bestemmingsborden, scherm in de cabine | Wordt in het spel getest |
+| Uni: Core, de gedeelde basis | Wordt in het spel getest |
+| Uni: Better Line Displays (venster, bestemmingsborden, scherm in de cabine) | Wordt in het spel getest |
 | Lijnbeheer, stations, spoorbouw, verplaatsen en ongedaan maken, kaart, spoornetwerk | In ontwikkeling, geen datum |
 
 Een onderdeel wordt hier pas beschreven als het in het spel is geprobeerd.

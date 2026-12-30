@@ -13,7 +13,7 @@
 
 ## Cosa arriva per primo
 
-La prima versione ha due parti: **Uni Core**, la base comune, e il mod delle **linee**, che dà un numero a ogni linea e lo mostra ovunque.
+La prima versione ha due parti: **Uni: Core**, la base comune, e **Uni: Better Line Displays**, che dà un numero a ogni linea e lo mostra ovunque.
 
 ### Tutte le tue linee in una finestra
 
@@ -43,8 +43,8 @@ _Immagini prese nel gioco, in francese, con una versione di prova. La prima vers
 
 | Parte | Stato |
 |---|---|
-| Uni Core, la base comune | In prova nel gioco |
-| Linee: finestra, indicatori, display in cabina | In prova nel gioco |
+| Uni: Core, la base comune | In prova nel gioco |
+| Uni: Better Line Displays (finestra, indicatori, display in cabina) | In prova nel gioco |
 | Esercizio delle linee, stazioni, costruzione dei binari, spostare e annullare, mappa, rete ferroviaria | In sviluppo, senza data |
 
 Una parte viene descritta qui solo dopo essere stata provata nel gioco.
